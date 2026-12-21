@@ -4,6 +4,8 @@ Cliente **PTP/IP** em **Python 3.11+ puro** (zero dependências externas — ape
 
 > Testado em hardware real: **Canon EOS Rebel T6 (Firmware `3-1.2.0`)** via Wi-Fi no Windows 10/11.
 
+![Interface Dark Studio do CanonWiFiPull](assets/screenshot.png)
+
 ## Por que este projeto existe?
 A Canon EOS Rebel T6 (1300D) não suporta o **EOS Utility** via Wi-Fi — o único modo sem fio oficial para acessar o cartão é **Conectar a smartphone**. Clientes PTP/IP genéricos costumam falhar com `WSAECONNRESET (10054)` porque a T6 exige o handshake estendido proprietário da Canon para listar e baixar arquivos.
 
@@ -134,6 +136,8 @@ canonconnect/
 ├── gui.py                   # Ponto de entrada da interface gráfica (tkinter)
 ├── icon/
 │   └── icon.ico             # Ícone multi-size do app / executável
+├── assets/
+│   └── screenshot.png       # Print da interface Dark Studio
 ├── canon_ptpip/
 │   ├── __init__.py          # Exports públicos
 │   ├── protocol.py          # Constantes PTP/IP, codecs binários e parser 0x9109
