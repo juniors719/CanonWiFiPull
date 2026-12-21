@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local pairing identity and saved profile (contains your device GUID / IP / MAC)
+.canon_ptpip_guid.json
+.canonwifipull_config.json
+
+# Downloaded photos and captures
+downloads/
+*.part
+*.CR2
+*.cr2
+*.JPG
+*.jpg
+*.JPEG
+*.jpeg
+*.MOV
+*.mov
+*.pcap
+*.pcapng
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
